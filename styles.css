@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0715;
+    color: white;
+}
+
+/* Navbar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    background: #100a1c;
+    border-bottom: 1px solid #302143;
+}
+
+nav h1 {
+    font-size: 30px;
+}
+
+nav span {
+    color: #a56aff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #a56aff;
+}
+
+/* Hero */
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(120deg, #190d2e, #48216e);
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #c7b8d9;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #9b5cff;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Sections */
+
+.section {
+    padding: 60px 6%;
+}
+
+.section h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #c49aff;
+}
+
+/* Search */
+
+input, select {
+    padding: 14px;
+    background: #1b1229;
+    color: white;
+    border: 1px solid #56347a;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    margin-right: 10px;
+}
+
+input {
+    width: 60%;
+}
+
+/* Anime cards */
+
+.anime-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    width: 200px;
+    background: #1b1229;
+    border: 1px solid #38234f;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a56aff;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 12px 5px;
+    font-size: 16px;
+}
+
+.card p {
+    color: #c49aff;
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+button {
+    background: #9251e8;
+    color: white;
+    border: none;
+    padding: 9px 13px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 3px;
+}
+
+button:hover {
+    background: #b27aff;
+}
+
+#message {
+    color: #c49aff;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #100a1c;
+    color: #c49aff;
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .anime-container {
+        justify-content: center;
+    }
+}
